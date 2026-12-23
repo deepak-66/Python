@@ -237,8 +237,8 @@ Python/
 
 ---
 Connect with Me
-GitHub: https://github.com/balaga06
-Email: nikhilbalaga06@gmail.com
+GitHub: https://github.com/deepak-66
+Email: ratnaladeepak66@gmail.com
 
 ## Continuous Learning
 
